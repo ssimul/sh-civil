@@ -1,0 +1,31 @@
+{
+  "name": "Civil Engineering Calculation by Sh. Simul",
+  "short_name": "SH. Simul Civil",
+  "description": "Civil Engineering PWA for Concrete, Rebar, Stirrup, Brickwork, Excavation, Plumbing, Electrical, Pile/Footing, Finishes & AI Drawing/Estimate.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

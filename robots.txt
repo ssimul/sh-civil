@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://simul-hauqe-sizan-01.simulhauqe2.workers.dev/sitemap.xml
